@@ -10,7 +10,7 @@
     "License": "Apache 2.0",
     "Media Type": ["Image"],
     "Computer Vision": "OCR",
-    "Deployed By": "DDOE"
+    "Deployed By": "Dataloop"
   },
   "codebase": {
     "type": "git",
